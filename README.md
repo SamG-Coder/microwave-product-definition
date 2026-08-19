@@ -9,11 +9,24 @@ Open `index.html` in a browser. No install, build, or local server is required.
 ## Project structure
 
 - `index.html` — product definition and research-backed content
+- `explorer.html` — interactive 17-assembly exploded-view technical explorer
 - `wwwroot/css/site.css` — responsive visual system and print layout
+- `wwwroot/css/explorer.css` — explorer interface and landscape technical-print layout
 - `wwwroot/js/site.js` — BOM data/filtering, cost calculator, navigation and print action
-- `wwwroot/images/` — supplied product concept reference
+- `wwwroot/js/explorer.js` — hotspot navigation, assembly records and control matrix
+- `wwwroot/images/` — product concept and M20-specific exploded proposal rendering
+- `docs/` — pre-generated proposal and exploded-view PDF deliverables
 
 The site is plain HTML, CSS, and JavaScript with no build step, server runtime, package manager, or database.
+
+## Proposal PDFs
+
+- `docs/M20-Product-Proposal.pdf` — A4 portrait commercial and product-development proposal
+- `docs/M20-Exploded-View.pdf` — A4 landscape exploded-view dossier and detailed assembly register
+
+The **Print proposal** and **Print technical PDF** actions apply the same professional print layouts directly in the browser. Enable background graphics in the print dialog for the intended cover treatment.
+
+The exploded rendering is a design-specific proposal visualization based on the written M20 specification. It is not Midea CAD, a manufacturing drawing, or a service diagram; component geometry must be replaced with supplier-controlled data during development.
 
 ## Publish with GitHub Pages
 
@@ -46,4 +59,4 @@ The product idea is credited to Andrew Ambrosino (`@ajambrosino`) via the X post
 
 ## Git
 
-The workspace is initialized as a local Git repository on `main`. No remote is configured and no content has been published. Given the internal product and sourcing data, choose repository hosting and visibility deliberately before adding a remote.
+The workspace is initialized as a Git repository on `main` and is configured for public GitHub Pages hosting.

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interactive technical explorer and exploded-view register for the M20 countertop microwave proposal.">
+    <meta name="theme-color" content="#171512">
+    <title>M20 Technical Explorer · Exploded View</title>
+    <link rel="stylesheet" href="wwwroot/css/site.css">
+    <link rel="stylesheet" href="wwwroot/css/explorer.css">
+</head>
+<body class="explorer-page">
+    <a class="skip-link" href="#explorer-main">Skip to explorer</a>
+
+    <header class="tech-header">
+        <a class="tech-brand" href="index.html" aria-label="Return to M20 proposal">
+            <span>M20</span>
+            <p>Technical explorer <small>Exploded view · Issue 0.4</small></p>
+        </a>
+        <nav aria-label="Technical explorer navigation">
+            <a href="index.html">Proposal</a>
+            <a href="#explorer-main">Explorer</a>
+            <a href="#matrix">Matrix</a>
+            <button type="button" data-print>Print technical PDF</button>
+        </nav>
+    </header>
+
+    <main id="explorer-main">
+        <section class="explorer-print-cover print-only">
+            <div class="explorer-print-cover__top">
+                <span>M20</span>
+                <p>Technical exploded-view dossier</p>
+                <p>Issue 0.4 · 20 August 2026</p>
+            </div>
+            <div class="explorer-print-cover__title">
+                <p>MW-20B-700 / Architecture companion</p>
+                <h1>Seventeen assemblies.<br><em>One controlled system.</em></h1>
+                <p>A technical reference, procurement register and verification plan for the proposed Midea-based 20 L countertop microwave.</p>
+            </div>
+            <figure>
+                <img src="wwwroot/images/m20-exploded-technical.png" alt="M20-specific conceptual exploded rendering">
+                <figcaption>M20 proposal visualization · specified exterior · not manufacturing data</figcaption>
+            </figure>
+            <div class="explorer-print-cover__notice">
+                <strong>Engineering boundary</strong>
+                <p>High-voltage, RF, cavity, airflow, door and interlock parts are a supplier-qualified system. This document does not authorize construction, substitution, servicing or certification claims.</p>
+            </div>
+        </section>
+
+        <section class="tech-hero">
+            <div class="tech-hero__copy">
+                <p class="tech-eyebrow">Architecture companion / MW-20B-700</p>
+                <h1>Exploded-view<br><em>technical explorer.</em></h1>
+                <p>
+                    Inspect the proposed product system by assembly. Each line combines function,
+                    interface ownership, sourcing route, budget allowance and verification evidence.
+                </p>
+                <div class="tech-actions">
+                    <a class="tech-button tech-button--light" href="#workspace">Start exploring</a>
+                    <button class="tech-button" type="button" data-print>Print technical PDF</button>
+                    <a class="tech-button" href="docs/M20-Exploded-View.pdf" download>Download PDF</a>
+                </div>
+            </div>
+            <dl class="tech-hero__metrics">
+                <div><dt>17</dt><dd>core assemblies</dd></div>
+                <div><dt>21</dt><dd>procurement lines</dd></div>
+                <div><dt>9</dt><dd>controlled-system parts</dd></div>
+                <div><dt>$46.00</dt><dd>material target</dd></div>
+            </dl>
+        </section>
+
+        <aside class="technical-notice">
+            <span>Visualization status</span>
+            <p>
+                This design-specific exploded rendering follows the M20 exterior, dimensional envelope and
+                proposed architecture. Component geometry remains conceptual until Midea supplies controlled CAD.
+            </p>
+            <p>Planning basis: 10,000 units · USD · Class 4 estimate · Midea platform subject to RFQ</p>
+        </aside>
+
+        <section class="explorer-section" id="workspace" aria-labelledby="workspace-title">
+            <header class="explorer-section__heading">
+                <div>
+                    <p>01 / Interactive workspace</p>
+                    <h2 id="workspace-title">Select an assembly.<br>Trace its obligations.</h2>
+                </div>
+                <p>Use the numbered hotspots or assembly register. The image position is illustrative; the written specification controls this proposal.</p>
+            </header>
+
+            <div class="explorer-toolbar">
+                <label>
+                    <span>Find an assembly</span>
+                    <input type="search" placeholder="Search function, system or supplier route…" data-part-search>
+                </label>
+                <div class="explorer-filters" role="group" aria-label="Filter assemblies">
+                    <button class="is-active" type="button" data-group="all">All <span>17</span></button>
+                    <button type="button" data-group="structure">Structure <span>5</span></button>
+                    <button type="button" data-group="cooking">Cooking <span>4</span></button>
+                    <button type="button" data-group="power">RF + HV <span>4</span></button>
+                    <button type="button" data-group="support">Support <span>4</span></button>
+                </div>
+            </div>
+
+            <div class="explorer-workspace">
+                <aside class="assembly-nav" aria-label="Assembly register">
+                    <div class="assembly-nav__head">
+                        <span>Assembly register</span>
+                        <output data-result-count>17 shown</output>
+                    </div>
+                    <div class="assembly-list" data-part-list></div>
+                    <p class="assembly-empty" hidden data-part-empty>No assemblies match this filter.</p>
+                </aside>
+
+                <div class="exploded-stage">
+                    <figure class="exploded-canvas">
+                        <img src="wwwroot/images/m20-exploded-technical.png" alt="M20 conceptual exploded rendering with interactive assembly positions">
+                        <div class="exploded-pins" data-exploded-pins></div>
+                        <figcaption>
+                            <span>M20 design-specific proposal visualization</span>
+                            <span>Hotspots are controlled navigation labels, not dimensional callouts.</span>
+                        </figcaption>
+                    </figure>
+                    <div class="stage-legend">
+                        <span><i class="legend-dot legend-dot--selected"></i>Selected</span>
+                        <span><i class="legend-dot legend-dot--critical"></i>Controlled system</span>
+                        <span><i class="legend-dot"></i>Standard assembly</span>
+                    </div>
+                </div>
+
+                <aside class="assembly-detail" data-part-detail aria-live="polite">
+                    <div class="assembly-detail__head">
+                        <span data-detail-id>01</span>
+                        <div>
+                            <p data-detail-system>Enclosure</p>
+                            <strong data-detail-risk>Medium risk</strong>
+                        </div>
+                    </div>
+                    <h2 data-detail-name>Outer casing panels</h2>
+                    <p class="assembly-detail__summary" data-detail-function></p>
+                    <dl class="detail-register">
+                        <div><dt>Specification</dt><dd data-detail-spec></dd></div>
+                        <div><dt>Interfaces</dt><dd data-detail-interfaces></dd></div>
+                        <div><dt>Suggested route</dt><dd data-detail-route></dd></div>
+                        <div><dt>Verification</dt><dd data-detail-verification></dd></div>
+                    </dl>
+                    <div class="detail-commercial">
+                        <p><span>Planning range</span><strong data-detail-range></strong></p>
+                        <p><span>Target / unit</span><strong data-detail-target></strong></p>
+                    </div>
+                    <p class="detail-warning" data-detail-warning></p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="completion-section" aria-labelledby="completion-title">
+            <header>
+                <p>02 / Production completion</p>
+                <h2 id="completion-title">Four lines complete<br>the purchasable product.</h2>
+            </header>
+            <div class="completion-grid">
+                <article><span>18</span><div><h3>Wiring harness &amp; connectors</h3><p>Complete internal harness, terminals, sleeving and protective-earth leads.</p></div><strong>$1.05</strong></article>
+                <article><span>19</span><div><h3>Protection &amp; EMI set</h3><p>Line fuse, thermal cut-outs, filter and grounding hardware.</p></div><strong>$1.05</strong></article>
+                <article><span>20</span><div><h3>Hardware, gaskets &amp; labels</h3><p>Fasteners, clips, edge protection, rating and caution labels.</p></div><strong>$0.78</strong></article>
+                <article><span>21</span><div><h3>Retail packaging</h3><p>Carton, protective forms, bag, manual and transit protection.</p></div><strong>$2.90</strong></article>
+            </div>
+        </section>
+
+        <section class="matrix-section" id="matrix" aria-labelledby="matrix-title">
+            <header class="explorer-section__heading">
+                <div>
+                    <p>03 / Control matrix</p>
+                    <h2 id="matrix-title">Ownership, cost<br>and evidence at a glance.</h2>
+                </div>
+                <p>Planning allowances are not quotations. Safety classifications and verification routes require confirmation by Midea and the certification body.</p>
+            </header>
+            <div class="matrix-table-wrap">
+                <table class="matrix-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">ID</th>
+                            <th scope="col">Assembly</th>
+                            <th scope="col">System</th>
+                            <th scope="col">Owner / route</th>
+                            <th scope="col">Risk</th>
+                            <th scope="col">Target</th>
+                            <th scope="col">Required evidence</th>
+                        </tr>
+                    </thead>
+                    <tbody data-matrix-body></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="technical-boundary">
+            <div>
+                <p>04 / Release boundary</p>
+                <h2>Do not release a purchase order<br>without controlled evidence.</h2>
+            </div>
+            <ol>
+                <li><span>01</span>Final construction BOM and approved vendor list</li>
+                <li><span>02</span>Agency certificates and authorization records</li>
+                <li><span>03</span>FDA product and quality-control reporting package</li>
+                <li><span>04</span>Golden sample and signed cosmetic limit set</li>
+                <li><span>05</span>DFMEA, process FMEA and production control plan</li>
+                <li><span>06</span>End-of-line functional and leakage-test specification</li>
+            </ol>
+        </section>
+
+        <section class="print-register print-only">
+            <header>
+                <p>Assembly register / controlled proposal</p>
+                <h2>Detailed component records</h2>
+            </header>
+            <div class="print-register__grid" data-print-register></div>
+        </section>
+    </main>
+
+    <footer class="tech-footer">
+        <div>
+            <span>M20</span>
+            <p>Technical explorer · proposal companion · not for manufacture or service</p>
+        </div>
+        <p><a href="index.html">Return to product proposal</a> · Idea source credited to Andrew Ambrosino (@ajambrosino)</p>
+    </footer>
+
+    <script src="wwwroot/js/explorer.js"></script>
+</body>
+</html>

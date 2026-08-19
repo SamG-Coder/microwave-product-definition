@@ -1,0 +1,12 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor state
+.vscode/
+.idea/
+*.code-workspace
+
+# Local tooling
+*.log

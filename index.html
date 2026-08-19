@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Internal product definition, sourcing plan, BOM and commercial model for the M20 countertop microwave.">
+    <meta name="theme-color" content="#171512">
+    <title>M20 Countertop Microwave · Product Definition</title>
+    <link rel="stylesheet" href="wwwroot/css/site.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header" data-site-header>
+        <a class="wordmark" href="#product" aria-label="M20 product definition home">
+            <span class="wordmark__mark" aria-hidden="true">M20</span>
+            <span class="wordmark__text">Product definition <small>Issue 0.3 · Internal</small></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+            <span>Menu</span>
+            <i aria-hidden="true"></i>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation" data-site-nav>
+            <a href="#product">Product</a>
+            <a href="#architecture">Architecture</a>
+            <a href="#bom">BOM</a>
+            <a href="#partners">Partners</a>
+            <a href="#economics">Economics</a>
+            <a href="#roadmap">Roadmap</a>
+            <a class="nav-cta" href="#sources">Evidence</a>
+        </nav>
+    </header>
+    <main id="main-content">
+<div class="reading-progress" aria-hidden="true"><span data-reading-progress></span></div>
+
+<section class="hero" id="product" aria-labelledby="hero-title">
+    <div class="hero__content">
+        <p class="eyebrow"><span>Product definition</span> MW-20B-700 · US launch</p>
+        <h1 id="hero-title">Quiet form.<br /><em>Everyday heat.</em></h1>
+        <p class="hero__lede">
+            A compact 20&nbsp;L microwave built on a Midea 0.7&nbsp;cu.&nbsp;ft. platform,
+            re-authored as a warm, furniture-like object for design-conscious kitchens.
+        </p>
+        <div class="hero__actions">
+            <a class="button button--light" href="#bom">Review the build</a>
+            <button class="button button--ghost" type="button" data-print>Print brief</button>
+        </div>
+        <dl class="hero__metrics" aria-label="Key product targets">
+            <div><dt>20 L</dt><dd>cavity</dd></div>
+            <div><dt>700 W</dt><dd>output</dd></div>
+            <div><dt>17.3 in</dt><dd>width</dd></div>
+            <div><dt>$149.99</dt><dd>target MSRP</dd></div>
+        </dl>
+    </div>
+    <figure class="hero__visual">
+        <img src="wwwroot/images/m20-design-reference.png" alt="Warm bronze countertop microwave in a dark, softly lit kitchen" />
+        <figcaption>
+            <span>Visual north star</span>
+            <a href="https://x.com/ajambrosino/status/2090124234806956378" target="_blank" rel="noreferrer">Idea source · Andrew Ambrosino (@ajambrosino) ↗</a>
+        </figcaption>
+    </figure>
+    <div class="hero__rail" aria-hidden="true">
+        <span>01</span>
+        <i></i>
+        <span>Concept / RFQ</span>
+    </div>
+</section>
+
+<aside class="decision-strip" aria-label="Project decisions">
+    <p><span class="status-dot"></span> Working basis</p>
+    <dl>
+        <div><dt>Platform</dt><dd>Midea MMC07 class</dd></div>
+        <div><dt>Design route</dt><dd>New skin, proven core</dd></div>
+        <div><dt>Volume</dt><dd>10,000 unit launch</dd></div>
+        <div><dt>Market</dt><dd>United States / 120 V</dd></div>
+    </dl>
+    <p class="decision-strip__note">Supplier engagement and all costs are pre-quote.</p>
+</aside>
+
+<section class="section section--paper" aria-labelledby="brief-title">
+    <div class="section-heading">
+        <p class="section-number">01 / Product brief</p>
+        <div>
+            <h2 id="brief-title">Start with a proven core.<br />Differentiate where people touch.</h2>
+            <p>
+                Do not develop a microwave powertrain from zero. Commission Midea to adapt its current
+                certified 0.7&nbsp;cu.&nbsp;ft. architecture, then invest in enclosure, door experience,
+                controls and CMF. This lowers engineering risk while preserving a distinctive exterior.
+            </p>
+        </div>
+    </div>
+
+    <div class="brief-grid">
+        <article class="brief-card brief-card--accent">
+            <p class="card-kicker">Design intent</p>
+            <h3>Countertop appliance,<br />interior-object presence.</h3>
+            <p>
+                The silhouette is calm and monolithic: deep black door glass, a warm metallic control
+                blade, one tactile dial and no visible button grid. Venting, seams and fasteners recede
+                from normal standing sightlines.
+            </p>
+            <ul class="plain-list">
+                <li>Warm neutral body, low-gloss and fingerprint resistant</li>
+                <li>One-handed control for the most common reheating task</li>
+                <li>Visible hierarchy reduced to display, dial and door</li>
+            </ul>
+        </article>
+
+        <div class="spec-sheet" aria-label="Target product specification">
+            <p class="card-kicker">Frozen launch targets</p>
+            <dl class="spec-list">
+                <div><dt>Model code</dt><dd>MW-20B-700</dd></div>
+                <div><dt>Installation</dt><dd>Countertop, residential</dd></div>
+                <div><dt>Capacity</dt><dd>0.7 cu. ft. / 20 L</dd></div>
+                <div><dt>Output / input</dt><dd>700 W / 1,050 W</dd></div>
+                <div><dt>Electrical</dt><dd>120 VAC · 60 Hz · 8.75 A</dd></div>
+                <div><dt>Envelope</dt><dd>17.3 W × 13.0 D × 10.2 H in</dd></div>
+                <div><dt>Mass</dt><dd>≤ 22 lb / 10.0 kg target</dd></div>
+                <div><dt>Turntable</dt><dd>10 in / 255 mm glass</dd></div>
+                <div><dt>Power levels</dt><dd>10 + weight/time defrost</dd></div>
+                <div><dt>Warranty</dt><dd>1 year limited</dd></div>
+            </dl>
+            <p class="source-note">Baseline verified against Midea MMC07COAST and MMC07S2 series public specifications. <a href="#source-s1">S1–S2</a></p>
+        </div>
+    </div>
+
+    <div class="requirements-grid">
+        <article>
+            <span class="requirement-icon" aria-hidden="true">A</span>
+            <h3>Simple by default</h3>
+            <p>Rotate for time, press to start, press again for +30 seconds. Secondary modes sit behind deliberate dial actions.</p>
+        </article>
+        <article>
+            <span class="requirement-icon" aria-hidden="true">B</span>
+            <h3>Serviceable platform</h3>
+            <p>Retain Midea mounting points, airflow, waveguide geometry and approved safety architecture wherever possible.</p>
+        </article>
+        <article>
+            <span class="requirement-icon" aria-hidden="true">C</span>
+            <h3>Quiet in the room</h3>
+            <p>Target ≤52 dBA at 1 m in nominal heating and provide a user-selectable silent key-tone mode.</p>
+        </article>
+        <article>
+            <span class="requirement-icon" aria-hidden="true">D</span>
+            <h3>Certification first</h3>
+            <p>No styling change may compromise door retention, leakage control, ventilation, grounding or fire enclosure.</p>
+        </article>
+    </div>
+</section>
+
+<section class="section section--warm" aria-labelledby="exterior-title">
+    <div class="section-heading section-heading--compact">
+        <p class="section-number">02 / Exterior system</p>
+        <div>
+            <h2 id="exterior-title">A precise material recipe,<br />not a mood board.</h2>
+            <p>The supplied rendering is translated below into measurable geometry, finish and interaction requirements.</p>
+        </div>
+    </div>
+
+    <div class="exterior-layout">
+        <figure class="exterior-image">
+            <img src="wwwroot/images/m20-design-reference.png" alt="Reference view showing the microwave's black glass door and bronze control panel" />
+            <figcaption>Reference only · final appearance sample to be approved under D65 and 3000 K lighting.</figcaption>
+        </figure>
+        <div class="detail-stack">
+            <article class="detail-card">
+                <p class="card-kicker">01 · Form</p>
+                <h3>Soft monolith</h3>
+                <p>14 mm nominal outer corner radius, 4 mm front shadow line, visually continuous top and side wrap. Rear service panel and vents remain supplier-led.</p>
+            </article>
+            <article class="detail-card">
+                <p class="card-kicker">02 · Interface</p>
+                <h3>One deliberate control</h3>
+                <p>36 mm dial with knurled edge, positive detents and press action. White four-digit segmented display hides behind smoked lens when idle.</p>
+            </article>
+            <article class="detail-card">
+                <p class="card-kicker">03 · Door</p>
+                <h3>Black plane, safe release</h3>
+                <p>Edge-to-edge black glass appearance with concealed mesh. Integrate a certifiable two-action child-resistant release into the recessed pull.</p>
+            </article>
+        </div>
+    </div>
+
+    <div class="cmf-board" aria-label="Color, material and finish specification">
+        <div class="cmf-intro">
+            <p class="card-kicker">CMF / Rev A</p>
+            <h3>Warm metal, controlled contrast</h3>
+            <p>Master plaques and limit samples are contractual deliverables. Digital values are communication aids, not production color standards.</p>
+        </div>
+        <article>
+            <span class="swatch swatch--body"></span>
+            <p><strong>Body wrap</strong><small>Pre-painted steel · RAL 1019 direction · 15–20 GU</small></p>
+        </article>
+        <article>
+            <span class="swatch swatch--blade"></span>
+            <p><strong>Control blade</strong><small>Brushed 304 SS + warm bronze PVD · vertical grain</small></p>
+        </article>
+        <article>
+            <span class="swatch swatch--glass"></span>
+            <p><strong>Door glass</strong><small>Black ceramic frit · ≤4% haze outside viewing zone</small></p>
+        </article>
+        <article>
+            <span class="swatch swatch--accent"></span>
+            <p><strong>Dial accent</strong><small>Aluminum cap · bead blast + champagne anodize</small></p>
+        </article>
+    </div>
+
+    <div class="tolerance-note">
+        <span>Critical appearance tolerances</span>
+        <p>Front glass-to-blade gap 2.0 ±0.5 mm · dial runout ≤0.25 mm · front-face flushness ≤0.6 mm · color ΔE00 ≤1.5 lot-to-master.</p>
+    </div>
+</section>
+
+<section class="section section--dark" id="architecture" aria-labelledby="architecture-title">
+    <div class="section-heading section-heading--compact">
+        <p class="section-number">03 / Product architecture</p>
+        <div>
+            <h2 id="architecture-title">Twenty-one procurement lines.<br />One controlled safety system.</h2>
+            <p>
+                Seventeen core assemblies form the canonical product breakdown. Four production lines
+                complete the purchasable BOM: harness, protection/EMI set, hardware/labels and packaging.
+            </p>
+        </div>
+    </div>
+
+    <div class="architecture-layout architecture-layout--list">
+        <div class="parts-index" aria-label="Canonical 17-part architecture">
+            <ol>
+                <li><span>01</span><p><strong>Outer casing panels</strong><small>Top, sides, base and rear</small></p></li>
+                <li><span>02</span><p><strong>Door assembly</strong><small>Frame, mesh, glass, seals, hinges</small></p></li>
+                <li><span>03</span><p><strong>Control panel</strong><small>Display, encoder, PCB and fascia</small></p></li>
+                <li><span>04</span><p><strong>Cooking cavity</strong><small>Enamel-coated chamber</small></p></li>
+                <li><span>05</span><p><strong>Waveguide cover</strong><small>Mica dielectric sheet</small></p></li>
+                <li><span>06</span><p><strong>Glass turntable</strong><small>Tempered 255 mm platter</small></p></li>
+                <li><span>07</span><p><strong>Roller ring</strong><small>Three-wheel support</small></p></li>
+                <li><span>08</span><p><strong>Turntable motor</strong><small>Synchronous geared motor</small></p></li>
+                <li><span>09</span><p><strong>Magnetron</strong><small>2.45 GHz source, OEM matched</small></p></li>
+                <li><span>10</span><p><strong>HV transformer</strong><small>120 V platform-specific assembly</small></p></li>
+                <li><span>11</span><p><strong>HV capacitor</strong><small>Safety-discharge type</small></p></li>
+                <li><span>12</span><p><strong>HV diode</strong><small>Platform-qualified rectifier</small></p></li>
+                <li><span>13</span><p><strong>Cooling fan</strong><small>Motor, blade and duct interface</small></p></li>
+                <li><span>14</span><p><strong>Interior lamp</strong><small>High-temperature lamp and holder</small></p></li>
+                <li><span>15</span><p><strong>Interlock assembly</strong><small>Primary, secondary and monitor</small></p></li>
+                <li><span>16</span><p><strong>Power cord</strong><small>Grounded NEMA 5-15P cord set</small></p></li>
+                <li><span>17</span><p><strong>Rubber feet</strong><small>Four non-slip supports</small></p></li>
+            </ol>
+        </div>
+    </div>
+
+    <aside class="safety-boundary">
+        <div class="safety-boundary__icon" aria-hidden="true">!</div>
+        <div>
+            <p class="card-kicker">Engineering boundary</p>
+            <h3>Do not independently substitute high-voltage, RF, door or interlock parts.</h3>
+            <p>
+                Parts 2, 4, 5 and 9–15 form a certified system. Final ratings, spacing, grounding,
+                airflow, leakage performance and service procedures must come from Midea and the
+                accredited certification program. This brief is not an assembly or repair guide.
+            </p>
+        </div>
+    </aside>
+</section>
+
+<section class="section section--paper" id="bom" aria-labelledby="bom-title">
+    <div class="section-heading">
+        <p class="section-number">04 / Bill of materials</p>
+        <div>
+            <h2 id="bom-title">A quote-ready cost model,<br />with uncertainty left visible.</h2>
+            <p>
+                Prices are 10,000-unit USD planning allowances at the Midea factory, not supplier
+                quotations. Use the range for sensitivity; contract only against an approved AVL,
+                drawings, compliance evidence and a signed quotation.
+            </p>
+        </div>
+    </div>
+
+    <div class="bom-summary" aria-label="BOM summary">
+        <article><span>Recurring material</span><strong data-bom-total>$46.00</strong><small>target / unit</small></article>
+        <article><span>Core platform</span><strong data-core-total>$25.19</strong><small>RF + thermal + cavity</small></article>
+        <article><span>Differentiation</span><strong data-design-total>$15.03</strong><small>skin + UX + door</small></article>
+        <article><span>Quote confidence</span><strong>Class 4</strong><small>−15% / +25% estimate</small></article>
+    </div>
+
+    <div class="table-toolbar">
+        <label class="search-field">
+            <span>Search the BOM</span>
+            <input type="search" placeholder="Part, owner or route…" autocomplete="off" data-bom-search />
+        </label>
+        <div class="filter-group" role="group" aria-label="Filter parts by category">
+            <button class="is-active" type="button" data-bom-filter="all">All <span>21</span></button>
+            <button type="button" data-bom-filter="design">Exterior <span>4</span></button>
+            <button type="button" data-bom-filter="core">Core <span>13</span></button>
+            <button type="button" data-bom-filter="completion">Completion <span>4</span></button>
+        </div>
+    </div>
+
+    <div class="bom-table-wrap">
+        <table class="bom-table">
+            <thead>
+                <tr>
+                    <th scope="col">ID</th>
+                    <th scope="col">Part / specification</th>
+                    <th scope="col">Suggested route</th>
+                    <th scope="col">Planning range</th>
+                    <th scope="col">Target</th>
+                    <th scope="col">Evidence</th>
+                </tr>
+            </thead>
+            <tbody data-bom-body></tbody>
+        </table>
+        <p class="empty-state" hidden data-bom-empty>No BOM lines match that search.</p>
+    </div>
+    <p class="table-footnote">
+        Target total includes retail packaging but excludes assembly labor, factory overhead, tooling,
+        certification, freight, duty, warehousing, channel allowances and sales tax. Values round by line.
+    </p>
+</section>
+
+<section class="section section--sand" id="partners" aria-labelledby="partners-title">
+    <div class="section-heading section-heading--compact">
+        <p class="section-number">05 / Supplier & design route</p>
+        <div>
+            <h2 id="partners-title">Midea owns the platform.<br />ANIMA is the shortest design path.</h2>
+            <p>
+                Midea is the preferred contract manufacturer, subject to commercial acceptance, MOQ,
+                brand-license terms and a successful RFQ. ANIMA is recommended because its public
+                portfolio states that it has designed almost 100 microwave ovens for Midea.
+            </p>
+        </div>
+    </div>
+
+    <div class="partner-grid">
+        <article class="partner-card partner-card--primary">
+            <div class="partner-card__top">
+                <span class="partner-rank">Preferred OEM</span>
+                <span class="partner-code">01</span>
+            </div>
+            <h3>Midea Group</h3>
+            <p class="partner-role">Platform engineering · sourcing · tooling · assembly · factory QA</p>
+            <p>
+                Public 0.7 cu. ft. products establish a close technical baseline: 700 W output,
+                1,050 W input, 120 V/60 Hz, 10 in turntable and UL/cUL claims on the Canadian product page.
+            </p>
+            <dl>
+                <div><dt>Why</dt><dd>Existing architecture and microwave manufacturing depth</dd></div>
+                <div><dt>Ask</dt><dd>Private-label/ODM feasibility, MOQ, NRE, AVL and certification reuse</dd></div>
+                <div><dt>Contact</dt><dd>Official global contact route; request Kitchen Appliances B2B</dd></div>
+            </dl>
+            <a href="https://www.midea.com/global/contact-us" target="_blank" rel="noreferrer">Official contact <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="partner-card partner-card--recommended">
+            <div class="partner-card__top">
+                <span class="partner-rank">Recommended ID partner</span>
+                <span class="partner-code">02</span>
+            </div>
+            <h3>ANIMA Design</h3>
+            <p class="partner-role">Industrial design · user research · UI · CMF</p>
+            <p>
+                Directly relevant public evidence: ANIMA identifies Midea as a client and reports work
+                across almost 100 Midea microwave designs. This should reduce translation and DFM cycles.
+            </p>
+            <dl>
+                <div><dt>Why</dt><dd>Demonstrated Midea microwave relationship</dd></div>
+                <div><dt>Ask</dt><dd>Concept-to-CMF proposal coordinated with Midea engineering</dd></div>
+                <div><dt>Budget</dt><dd>$55k–$95k allowance; formal quote required</dd></div>
+            </dl>
+            <a href="https://anima.es/en/project/microwaves/" target="_blank" rel="noreferrer">View Midea work <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="partner-card">
+            <div class="partner-card__top">
+                <span class="partner-rank">US alternate</span>
+                <span class="partner-code">03</span>
+            </div>
+            <h3>RKS Design</h3>
+            <p class="partner-role">Industrial design · engineering · prototyping · DFM</p>
+            <p>Useful if US-led research, ergonomic validation and an integrated design/engineering workstream outweigh direct Midea experience.</p>
+            <dl>
+                <div><dt>Evidence</dt><dd>Public home-appliance practice and end-to-end development</dd></div>
+                <div><dt>Watch</dt><dd>Confirm microwave and Midea-specific program experience</dd></div>
+            </dl>
+            <a href="https://rksdesign.com/home-appliance-design/" target="_blank" rel="noreferrer">Review practice <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="partner-card">
+            <div class="partner-card__top">
+                <span class="partner-rank">Premium alternate</span>
+                <span class="partner-code">04</span>
+            </div>
+            <h3>Cesaroni Design</h3>
+            <p class="partner-role">Major-appliance industrial design · production detailing</p>
+            <p>Strong premium-appliance portfolio, including publicly documented Sub-Zero, Wolf and Cove work.</p>
+            <dl>
+                <div><dt>Evidence</dt><dd>Long-running major-appliance specialization</dd></div>
+                <div><dt>Watch</dt><dd>Confirm fit for compact, cost-constrained countertop product</dd></div>
+            </dl>
+            <a href="https://cesaroni.com/industries/major-appliances" target="_blank" rel="noreferrer">Review portfolio <span aria-hidden="true">↗</span></a>
+        </article>
+    </div>
+
+    <div class="engagement-sequence">
+        <p class="card-kicker">Recommended commercial sequence</p>
+        <ol>
+            <li><span>01</span><p><strong>Mutual NDA</strong><small>Issue one-page brief without proprietary geometry.</small></p></li>
+            <li><span>02</span><p><strong>Midea platform RFI</strong><small>Confirm ODM route, MOQ, target region and certification baseline.</small></p></li>
+            <li><span>03</span><p><strong>Joint design RFQ</strong><small>Ask Midea + ANIMA for coordinated scope, schedule, IP and NRE.</small></p></li>
+            <li><span>04</span><p><strong>Paid feasibility</strong><small>Freeze keep-out zones before appearance development.</small></p></li>
+        </ol>
+    </div>
+</section>
+
+<section class="section section--paper" id="economics" aria-labelledby="economics-title">
+    <div class="section-heading">
+        <p class="section-number">06 / Commercial model</p>
+        <div>
+            <h2 id="economics-title">Target $92 wholesale.<br />Hold $149.99 at retail.</h2>
+            <p>
+                At 10,000 units, the recurring model yields a $63.00 landed cost, 31.5% brand gross
+                margin and 38.7% retailer gross margin. The premium is anchored against Midea's
+                publicly listed stainless 0.7 cu. ft. comparator at $99.99. <a href="#source-s8">S8</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="economics-layout">
+        <form class="cost-calculator" data-cost-calculator>
+            <div class="calculator-heading">
+                <div>
+                    <p class="card-kicker">Scenario calculator</p>
+                    <h3>Pressure-test the channel</h3>
+                </div>
+                <button type="reset">Reset assumptions</button>
+            </div>
+
+            <label>
+                <span>Production volume <output data-volume-output>10,000 units</output></span>
+                <input type="range" min="0" max="2" step="1" value="1" data-volume />
+                <span class="range-labels"><small>2.5k</small><small>10k</small><small>50k</small></span>
+            </label>
+            <label>
+                <span>Freight, duty & inbound / unit <output data-logistics-output>$9.00</output></span>
+                <input type="range" min="5" max="16" step="0.5" value="9" data-logistics />
+            </label>
+            <label>
+                <span>Brand gross-margin target <output data-brand-output>31.5%</output></span>
+                <input type="range" min="20" max="45" step="0.5" value="31.5" data-brand-margin />
+            </label>
+            <label>
+                <span>Retailer gross-margin target <output data-retail-output>38.6%</output></span>
+                <input type="range" min="25" max="50" step="0.1" value="38.6" data-retail-margin />
+            </label>
+            <p class="calculator-note">Recommended prices are mathematical outputs, rounded up to the next $0.99 price point. Validate channel terms before launch.</p>
+        </form>
+
+        <div class="cost-output" aria-live="polite">
+            <div class="price-pair">
+                <article>
+                    <span>Recommended wholesale</span>
+                    <strong data-wholesale-price>$91.99</strong>
+                    <small>per unit · before rebates</small>
+                </article>
+                <article class="price-pair__retail">
+                    <span>Recommended retail</span>
+                    <strong data-retail-price>$149.99</strong>
+                    <small>calculated scenario MSRP</small>
+                </article>
+            </div>
+            <div class="waterfall" aria-label="Per-unit cost waterfall">
+                <div><span>Material</span><i style="--bar: 73%" data-material-bar></i><strong data-material-cost>$46.00</strong></div>
+                <div><span>Assembly + test</span><i style="--bar: 7%"></i><strong data-conversion-cost>$4.40</strong></div>
+                <div><span>Factory reserve</span><i style="--bar: 6%"></i><strong data-reserve-cost>$3.60</strong></div>
+                <div><span>Logistics + duty</span><i style="--bar: 14%" data-logistics-bar></i><strong data-logistics-cost>$9.00</strong></div>
+                <div class="waterfall__total"><span>Landed cost</span><i></i><strong data-landed-cost>$63.00</strong></div>
+            </div>
+            <dl class="scenario-stats">
+                <div><dt>Brand contribution</dt><dd data-brand-contribution>$28.99 / unit</dd></div>
+                <div><dt>NRE break-even</dt><dd data-break-even>8,003 units</dd></div>
+                <div><dt>First-run cash need</dt><dd data-cash-need>$862k</dd></div>
+            </dl>
+        </div>
+    </div>
+
+    <div class="nre-block">
+        <div>
+            <p class="card-kicker">One-time launch investment</p>
+            <h3>$232k working allowance</h3>
+            <p>NRE is excluded from recurring unit cost and recovered through contribution. It must be re-quoted after platform feasibility.</p>
+        </div>
+        <dl>
+            <div><dt>Industrial design + CMF</dt><dd>$75,000</dd></div>
+            <div><dt>Mechanical adaptation + prototypes</dt><dd>$42,000</dd></div>
+            <div><dt>Soft/hard tooling changes</dt><dd>$68,000</dd></div>
+            <div><dt>Certification + compliance testing</dt><dd>$32,000</dd></div>
+            <div><dt>Packaging, pilot and contingency</dt><dd>$15,000</dd></div>
+        </dl>
+    </div>
+</section>
+
+<section class="section section--dark" id="roadmap" aria-labelledby="roadmap-title">
+    <div class="section-heading section-heading--compact">
+        <p class="section-number">07 / Development roadmap</p>
+        <div>
+            <h2 id="roadmap-title">From brief to first shipment<br />in 36–44 weeks.</h2>
+            <p>Each phase closes with evidence. Calendar ranges assume a responsive Midea program, one exterior direction and no fundamental platform redesign.</p>
+        </div>
+    </div>
+
+    <ol class="roadmap">
+        <li>
+            <div class="roadmap__meta"><span>Step 01</span><small>Weeks 0–2</small></div>
+            <div><h3>Commercial alignment</h3><p>Approve target market, feature boundary, target cost, volume and intellectual-property position.</p></div>
+            <p class="roadmap__gate"><strong>Gate</strong> Signed brief + NDA + sourcing authority</p>
+        </li>
+        <li>
+            <div class="roadmap__meta"><span>Step 02</span><small>Weeks 2–5</small></div>
+            <div><h3>Midea RFI & platform selection</h3><p>Compare current 20 L / 700 W platforms, existing certifications, control architecture, MOQ and permissible cosmetic changes.</p></div>
+            <p class="roadmap__gate"><strong>Gate</strong> Platform letter + ROM quote + keep-out CAD</p>
+        </li>
+        <li>
+            <div class="roadmap__meta"><span>Step 03</span><small>Weeks 5–10</small></div>
+            <div><h3>Industrial design</h3><p>Develop three directions, down-select one, validate door reach, dial use, cleaning, sightlines, vent concealment and CMF feasibility.</p></div>
+            <p class="roadmap__gate"><strong>Gate</strong> Appearance model + user review + concept freeze</p>
+        </li>
+        <li>
+            <div class="roadmap__meta"><span>Step 04</span><small>Weeks 10–16</small></div>
+            <div><h3>Engineering & DFM</h3><p>Resolve panel stack-up, tooling, airflow, grounding, fire enclosure, interlocks, UI electronics, harness and service access with Midea.</p></div>
+            <p class="roadmap__gate"><strong>Gate</strong> Released CAD/BOM + DFMEA + compliance plan</p>
+        </li>
+        <li>
+            <div class="roadmap__meta"><span>Step 05</span><small>Weeks 16–22</small></div>
+            <div><h3>EVT builds</h3><p>Build engineering units and test heating performance, leakage margin, thermal rise, abnormal operation, acoustics, controls and appearance.</p></div>
+            <p class="roadmap__gate"><strong>Gate</strong> EVT report; no open safety-critical failures</p>
+        </li>
+        <li>
+            <div class="roadmap__meta"><span>Step 06</span><small>Weeks 22–32</small></div>
+            <div><h3>DVT & certification</h3><p>Use production-intent tooling and components for UL 923, FDA reporting evidence, FCC Part 18 and DOE standby/off-mode validation.</p></div>
+            <p class="roadmap__gate"><strong>Gate</strong> Agency authorization + golden samples</p>
+        </li>
+        <li>
+            <div class="roadmap__meta"><span>Step 07</span><small>Weeks 32–38</small></div>
+            <div><h3>PVT & line release</h3><p>Run pilot production; close process capability, end-of-line leakage test, functional test, cosmetic limits, packaging and traceability.</p></div>
+            <p class="roadmap__gate"><strong>Gate</strong> Pilot yield ≥95% + signed PPAP-equivalent pack</p>
+        </li>
+        <li>
+            <div class="roadmap__meta"><span>Step 08</span><small>Weeks 38–44</small></div>
+            <div><h3>Mass production & launch</h3><p>Release purchase order, lock change control, inspect first lot, stage spares and monitor 30/60/90-day field quality.</p></div>
+            <p class="roadmap__gate"><strong>Gate</strong> Shipment release + quality dashboard live</p>
+        </li>
+    </ol>
+</section>
+
+<section class="section section--paper" aria-labelledby="compliance-title">
+    <div class="section-heading">
+        <p class="section-number">08 / Safety & compliance</p>
+        <div>
+            <h2 id="compliance-title">Certification is a design input,<br />not a final inspection.</h2>
+            <p>
+                The launch unit is not certified by this document. Midea, the US responsible party and
+                accredited labs must establish the exact test program and reporting obligations for the
+                final construction.
+            </p>
+        </div>
+    </div>
+
+    <div class="compliance-grid">
+        <article>
+            <span>Federal radiation</span>
+            <h3>FDA 21 CFR 1030.10</h3>
+            <p>Two independent door interlocks, a monitor function, leakage limits, labels, manuals, quality-control records and product reporting.</p>
+            <a href="#source-s4">Evidence S4–S5</a>
+        </article>
+        <article>
+            <span>Electrical & fire</span>
+            <h3>UL 923, active edition</h3>
+            <p>Microwave cooking appliance construction and tests, including enclosure, abnormal operation and child-resistant door requirements.</p>
+            <a href="#source-s6">Evidence S6</a>
+        </article>
+        <article>
+            <span>RF emissions</span>
+            <h3>FCC 47 CFR Part 18</h3>
+            <p>Domestic microwaves are consumer ISM equipment and require authorization before marketing under the applicable route.</p>
+            <a href="#source-s7">Evidence S7</a>
+        </article>
+        <article>
+            <span>Energy</span>
+            <h3>DOE 10 CFR Part 430</h3>
+            <p>Validate standby and off-mode energy use using the applicable federal test procedure and certification requirements.</p>
+            <a href="#source-s9">Evidence S9</a>
+        </article>
+    </div>
+
+    <div class="release-checklist">
+        <div>
+            <p class="card-kicker">Non-negotiable release evidence</p>
+            <h3>Eight files before purchase order</h3>
+        </div>
+        <ol>
+            <li><span>01</span>Final construction BOM and approved vendor list</li>
+            <li><span>02</span>Agency certificates / authorization records</li>
+            <li><span>03</span>FDA product and quality-control reporting package</li>
+            <li><span>04</span>Golden samples and signed cosmetic limit set</li>
+            <li><span>05</span>DFMEA, process FMEA and control plan</li>
+            <li><span>06</span>End-of-line functional and leakage test specification</li>
+            <li><span>07</span>Packaging validation, labels and user/service literature</li>
+            <li><span>08</span>Change-control, traceability and field-action procedure</li>
+        </ol>
+    </div>
+</section>
+
+<section class="section section--sources" id="sources" aria-labelledby="sources-title">
+    <div class="section-heading section-heading--compact">
+        <p class="section-number">09 / Evidence register</p>
+        <div>
+            <h2 id="sources-title">What is verified.<br />What is still an assumption.</h2>
+            <p>Sources were reviewed 20 Aug 2026. Public pages can change; archive the selected platform evidence at supplier nomination.</p>
+        </div>
+    </div>
+
+    <div class="evidence-legend">
+        <p><span class="evidence evidence--inspiration">Inspiration</span> credited concept source, not engineering evidence</p>
+        <p><span class="evidence evidence--verified">Verified</span> public first-party or regulator source</p>
+        <p><span class="evidence evidence--market">Market</span> retailer evidence, time-sensitive</p>
+        <p><span class="evidence evidence--estimate">Estimate</span> internal planning allowance, quote required</p>
+    </div>
+
+    <ol class="source-list">
+        <li id="source-s0">
+            <span>S0 · Inspiration</span>
+            <div><h3>Andrew Ambrosino (@ajambrosino) · concept post</h3><p>Credited by the project owner as the source of the product idea and visual direction; not used as technical, supplier or pricing evidence.</p></div>
+            <a href="https://x.com/ajambrosino/status/2090124234806956378" target="_blank" rel="noreferrer" aria-label="Open Andrew Ambrosino's concept post on X">↗</a>
+        </li>
+        <li id="source-s1">
+            <span>S1 · Verified</span>
+            <div><h3>Midea MMC07COAST product page</h3><p>0.7 cu. ft., 700 W output, 1,050 W input, 17.3 × 13 × 10.2 in, 10 in turntable and UL/cUL claims.</p></div>
+            <a href="https://www.midea.com/ca/microwaves/countertop-microwaves/compact-microwave-oven.mmc07coast" target="_blank" rel="noreferrer" aria-label="Open Midea MMC07COAST source">↗</a>
+        </li>
+        <li id="source-s2">
+            <span>S2 · Verified</span>
+            <div><h3>Midea MMC07S2 series manual</h3><p>120 VAC, 60 Hz, 1,050 W rated input, 700 W rated output and countertop installation clearances.</p></div>
+            <a href="https://www.midea.com/content/dam/midea-aem/us/microwaves/mmc07s2abb/MMC07S2ABB.pdf" target="_blank" rel="noreferrer" aria-label="Open Midea user manual source">↗</a>
+        </li>
+        <li id="source-s3">
+            <span>S3 · Verified</span>
+            <div><h3>Midea global contact</h3><p>Official regional office and inquiry route. A private-label or ODM relationship is not established by this page.</p></div>
+            <a href="https://www.midea.com/global/contact-us" target="_blank" rel="noreferrer" aria-label="Open Midea global contact source">↗</a>
+        </li>
+        <li id="source-s4">
+            <span>S4 · Verified</span>
+            <div><h3>FDA microwave oven guidance</h3><p>Public explanation of 5 mW/cm² useful-life leakage limit at approximately 2 in and independent interlock requirements.</p></div>
+            <a href="https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens" target="_blank" rel="noreferrer" aria-label="Open FDA microwave guidance source">↗</a>
+        </li>
+        <li id="source-s5">
+            <span>S5 · Verified</span>
+            <div><h3>FDA radiation-control provisions summary</h3><p>Scope and requirements under 21 CFR Parts 1010 and 1030.10, including pre-sale and useful-life conditions.</p></div>
+            <a href="https://www.fda.gov/radiation-emitting-products/laws-and-regulations-radiation-emitting-products/summary-electronic-product-radiation-control-provisions-federal-food-drug-and-cosmetic-fdc-act" target="_blank" rel="noreferrer" aria-label="Open FDA regulation summary source">↗</a>
+        </li>
+        <li id="source-s6">
+            <span>S6 · Verified</span>
+            <div><h3>UL 923 scope and child-resistant door note</h3><p>Active microwave cooking appliance standard scope; certification-body interpretation controls the final program.</p></div>
+            <a href="https://www.shopulstandards.com/ProductDetail.aspx?productId=UL923" target="_blank" rel="noreferrer" aria-label="Open UL 923 source">↗</a>
+        </li>
+        <li id="source-s7">
+            <span>S7 · Verified</span>
+            <div><h3>47 CFR Part 18</h3><p>Current eCFR rules for consumer industrial, scientific and medical equipment, including domestic microwave ovens.</p></div>
+            <a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-18" target="_blank" rel="noreferrer" aria-label="Open FCC Part 18 source">↗</a>
+        </li>
+        <li id="source-s8">
+            <span>S8 · Market</span>
+            <div><h3>Target Midea 0.7 cu. ft. stainless comparator</h3><p>Public listing observed at $99.99; retailer prices and availability are time-sensitive.</p></div>
+            <a href="https://www.target.com/p/midea-0-7-cu-ft-countertop-microwave-oven-700w-11-power-levels-stainless-steel/-/A-1009494310" target="_blank" rel="noreferrer" aria-label="Open Target comparator source">↗</a>
+        </li>
+        <li id="source-s9">
+            <span>S9 · Verified</span>
+            <div><h3>US DOE microwave test procedure</h3><p>Federal standby/off-mode test procedure context under 10 CFR Part 430 and IEC 62301 references.</p></div>
+            <a href="https://www.energy.gov/sites/default/files/2022-03/mwo-tp-fr.pdf" target="_blank" rel="noreferrer" aria-label="Open DOE test procedure source">↗</a>
+        </li>
+        <li id="source-s10">
+            <span>S10 · Verified</span>
+            <div><h3>ANIMA · Midea microwave portfolio</h3><p>ANIMA states that it has designed almost 100 microwave ovens for Midea across research, interaction and styling.</p></div>
+            <a href="https://anima.es/en/project/microwaves/" target="_blank" rel="noreferrer" aria-label="Open ANIMA Midea portfolio source">↗</a>
+        </li>
+    </ol>
+
+    <aside class="assumption-box">
+        <p class="card-kicker">Open assumptions requiring RFQ closure</p>
+        <ul>
+            <li>Midea will accept a private-label/ODM 10,000-unit launch program.</li>
+            <li>An existing US-certified construction can accommodate the proposed door, fascia and controls.</li>
+            <li>The warm PVD / pre-painted steel CMF can meet $46 material cost at launch volume.</li>
+            <li>The launch can retain $149.99 MSRP without slotting, promotional or returns allowances in the base model.</li>
+            <li>All BOM prices, design fees, tooling and certification budgets remain Class 4 estimates until quoted.</li>
+        </ul>
+    </aside>
+
+    <div class="closing-statement">
+        <p>Next decision</p>
+        <h2>Authorize a two-week Midea RFI<br />and a coordinated ANIMA feasibility quote.</h2>
+        <a class="button button--dark" href="#partners">Review engagement route</a>
+    </div>
+</section>
+    </main>
+    <footer class="site-footer">
+        <div>
+            <span class="wordmark__mark" aria-hidden="true">M20</span>
+            <p>Internal product definition · not for manufacture or certification.</p>
+        </div>
+        <p>Prepared 20 Aug 2026 · USD planning basis · <a href="#sources">Source register</a></p>
+    </footer>
+    <script src="wwwroot/js/site.js"></script>
+</body>
+</html>
